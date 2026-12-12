@@ -8,11 +8,11 @@ I build web apps, LLM-powered assistants and trading automation, and take projec
 
 | Project | What it does | Tech | Link |
 |---|---|---|---|
-| **Office Elegance Online Store** | Full e-commerce storefront for a furniture business established in 1996: catalogue, search, variants, WhatsApp ordering and admin tools | Next.js, Supabase, Tailwind CSS, Vercel | [Live demo](ADD-LINK) |
-| **The Sofa Hub AI Virtual Assistant** | Shop FAQ chatbot that answers only from approved product and policy data, captures leads and hands off to WhatsApp | Next.js, Gemini API, Google Sheets, Vercel | [Live demo](ADD-LINK) |
-| **Telegram-to-MT5 Trading Automation** | Parses XAUUSD signals from Telegram and manages MT5 limit orders with risk controls, plus an analytics dashboard | Python, MetaTrader 5, Telethon, SQLite | [Demo](ADD-LINK) |
-| **Trading Charts** | TradingView-style charting and manual backtesting suite for gold, with drawing tools and multi-timeframe candles | Python, Flask, HTML5 Canvas, Vercel | [Live demo](ADD-LINK) |
-| **Test & Discover Quiz Platform** | Privacy-first personality and career quizzes with instant in-browser results, no account needed | Next.js, TypeScript, Vercel | [Live demo](ADD-LINK) |
+| **Office Elegance Online Store** | Full e-commerce storefront for a furniture business established in 1996: catalogue, search, variants, WhatsApp ordering and admin tools | Next.js, Supabase, Tailwind CSS, Vercel | [Live demo](officeelegance.com.pk) |
+| **The Sofa Hub AI Virtual Assistant** | Shop FAQ chatbot that answers only from approved product and policy data, captures leads and hands off to WhatsApp | Next.js, Gemini API, Google Sheets, Vercel | [Live demo](https://thesofahub-chatbot.vercel.app/) |
+| **Telegram-to-MT5 Trading Automation** | Parses XAUUSD signals from Telegram and manages MT5 limit orders with risk controls, plus an analytics dashboard | Python, MetaTrader 5, Telethon, SQLite | [Demo](https://engulfing-bot-demo-deploy.vercel.app/) |
+| **Trading Charts** | TradingView-style charting and manual backtesting suite for gold, with drawing tools and multi-timeframe candles | Python, Flask, HTML5 Canvas, Vercel | [Live demo](https://trading-charts-portfolio-demo.vercel.app/) |
+| **Test & Discover Quiz Platform** | Privacy-first personality and career quizzes with instant in-browser results, no account needed | Next.js, TypeScript, Vercel | [Live demo](testanddiscover.com) |
 
 ## Tech I work with
 
@@ -30,5 +30,5 @@ I build web apps, LLM-powered assistants and trading automation, and take projec
 ## Get in touch
 
 - Email: abwahabcs@gmail.com
-- LinkedIn: [ADD-LINK](ADD-LINK)
-- Portfolio: [ADD-LINK](ADD-LINK)
+- LinkedIn: [ADD-LINK](https://www.linkedin.com/in/abdul-wahab-262144173/)
+- Portfolio: [ADD-LINK](abwahab.com)

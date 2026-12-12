@@ -8,7 +8,7 @@ I build web apps, LLM-powered assistants and trading automation, and take projec
 
 | Project | What it does | Tech | Link |
 |---|---|---|---|
-| **Office Elegance Online Store** | Full e-commerce storefront for a furniture business established in 1996: catalogue, search, variants, WhatsApp ordering and admin tools | Next.js, Supabase, Tailwind CSS, Vercel | [Live demo](officeelegance.com.pk) |
+| **Office Elegance Online Store** | Full e-commerce storefront for a furniture business established in 1996: catalogue, search, variants, WhatsApp ordering and admin tools | Next.js, Supabase, Tailwind CSS, Vercel | [Live demo](https://www.officeelegance.com.pk) |
 | **The Sofa Hub AI Virtual Assistant** | Shop FAQ chatbot that answers only from approved product and policy data, captures leads and hands off to WhatsApp | Next.js, Gemini API, Google Sheets, Vercel | [Live demo](https://thesofahub-chatbot.vercel.app/) |
 | **Telegram-to-MT5 Trading Automation** | Parses XAUUSD signals from Telegram and manages MT5 limit orders with risk controls, plus an analytics dashboard | Python, MetaTrader 5, Telethon, SQLite | [Demo](https://engulfing-bot-demo-deploy.vercel.app/) |
 | **Trading Charts** | TradingView-style charting and manual backtesting suite for gold, with drawing tools and multi-timeframe candles | Python, Flask, HTML5 Canvas, Vercel | [Live demo](https://trading-charts-portfolio-demo.vercel.app/) |

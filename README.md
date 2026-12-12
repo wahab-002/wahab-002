@@ -30,5 +30,5 @@ I build web apps, LLM-powered assistants and trading automation, and take projec
 ## Get in touch
 
 - Email: abwahabcs@gmail.com
-- LinkedIn: [ADD-LINK](https://www.linkedin.com/in/abdul-wahab-262144173/)
-- Portfolio: [ADD-LINK](https://abwahab.com)
+- LinkedIn: [Open LinkedIn](https://www.linkedin.com/in/abdul-wahab-262144173/)
+- Portfolio: [Open Portfolio](https://abwahab.com)
